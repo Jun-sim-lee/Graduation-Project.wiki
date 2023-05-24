@@ -5,4 +5,4 @@
   * [Requirements](https://github.com/) 
   * [Tech Stack](https://github.com/)
   * [ERD](https://github.com/Jun-sim-lee/Graduation-Project/wiki/ERD)
-  * [Scenario](https://github.com/)
+  * [Scenario](https://github.com/Jun-sim-lee/Graduation-Project/wiki/Scenario)
