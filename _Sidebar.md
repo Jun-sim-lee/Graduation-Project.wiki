@@ -1,4 +1,4 @@
-* [WMI wiki](https://github.com/)
+* [WMI wiki](https://github.com/Jun-sim-lee/Graduation-Project/wiki)
 * Team
   * [Members](https://github.com/)
 * Project
